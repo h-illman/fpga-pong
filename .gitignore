@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+*.axf
+*.srec
+*.amp
+*.objdump
+
+# OS/editor files
+.DS_Store
+Thumbs.db
