@@ -54,7 +54,3 @@ This project is designed around the specific memory-mapped addresses used in the
 - HEX display
 
 If your hardware design uses different addresses or peripherals, you will need to update the definitions in `ECE3375FinalProject.c`.
-
-## Author
-
-Drew Hillman
