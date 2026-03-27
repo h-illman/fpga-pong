@@ -15,7 +15,7 @@ The program draws the game directly to the VGA pixel buffer, reads two ADC chann
 
 - `ECE3375FinalProject.c` – main game source code
 - `makefile` – build script generated for the Intel FPGA Monitor Program
-- Build outputs such as `.axf`, `.srec`, `.o`, and `.amp`
+- Build outputs
 
 ## How it works
 
